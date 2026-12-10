@@ -24,10 +24,10 @@ properties:
   DB_USER:                                  # env var from the synced Secret
     aws: lke/preprod/microproxy               # secret name or full ARN (required)
     field: username
-    region: ap-south-1                      # key of a JSON secret (optional)
+    region: us-east-1                      # key of a JSON secret (optional)
   DB_PASSWORD_FILE:                         # file; the env var holds the path
     aws: lke/preprod/microproxy
     field: password
     mount: /var/run/secrets/db/password
-    region: ap-south-1
+    region: us-east-1
   revision : 4
