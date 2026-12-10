@@ -18,4 +18,15 @@ deploy:
     - 8080
     - 80
 properties:
-    revision : 0
+  APP_ENV: preprod                          # plain property, unchanged
+  DB_PASSWORD:                              # Vault source, unchanged
+    vault: db_password
+  DB_USER:                                  # env var from the synced Secret
+    aws: lke/microproxy/mysql               # secret name or full ARN (required)
+    field: username                         # key of a JSON secret (optional)
+  DB_PASSWORD_FILE:                         # file; the env var holds the path
+    aws: lke/microproxy/mysql
+    field: password
+    mount: /var/run/secrets/db/password
+    region: ap-south-1
+    revision : 2
