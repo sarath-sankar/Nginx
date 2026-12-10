@@ -22,11 +22,11 @@ properties:
   DB_PASSWORD:                              # Vault source, unchanged
     vault: db_password
   DB_USER:                                  # env var from the synced Secret
-    aws: lke/preprod/microproxy               # secret name or full ARN (required)
+    aws: eso-test/micro_proxy/db               # secret name or full ARN (required)
     field: username
     region: ap-south-1                      # key of a JSON secret (optional)
   DB_PASSWORD_FILE:                         # file; the env var holds the path
-    aws: lke/preprod/microproxy
+    aws: eso-test/micro_proxy/db
     field: password
     mount: /var/run/secrets/db/password
     region: ap-south-1
