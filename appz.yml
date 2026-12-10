@@ -12,7 +12,8 @@ build:
         
 deploy:
     context: sarath-sankar/DEV
-    replicas: 1
+    strategy: rolling
+    replicas: 3
     port:
     - 8080
     - 80
