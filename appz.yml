@@ -23,7 +23,8 @@ properties:
     vault: db_password
   DB_USER:                                  # env var from the synced Secret
     aws: lke/microproxy/mysql               # secret name or full ARN (required)
-    field: username                         # key of a JSON secret (optional)
+    field: username
+    region: ap-south-1                      # key of a JSON secret (optional)
   DB_PASSWORD_FILE:                         # file; the env var holds the path
     aws: lke/microproxy/mysql
     field: password
