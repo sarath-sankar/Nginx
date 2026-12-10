@@ -19,8 +19,7 @@ deploy:
     - 80
 properties:
   APP_ENV: preprod                          # plain property, unchanged
-  DB_PASSWORD:                              # Vault source, unchanged
-    vault: db_password
+  DB_PASSWORD: DB_PASSWORD_FILE                             # Vault source, unchanged #    vault: db_password
   DB_USER:                                  # env var from the synced Secret
     aws: eso-test/micro_proxy/db               # secret name or full ARN (required)
     field: username
