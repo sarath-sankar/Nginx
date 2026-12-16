@@ -14,7 +14,7 @@ deploy:
     context: sarath-sankar/DEV
     strategy: rolling
     rolling_maxsurge: 0
-    rolling_maxunavailable: 1
+    rolling_maxunavailable: 2
     minReadySeconds: 15
     readinessProbe:
       httpGet:
@@ -24,7 +24,7 @@ deploy:
       periodSeconds: 5
     pdb:
       minAvailable: 2
-    replicas: 3
+    replicas: 5
     port:
     - 8080
     - 80
