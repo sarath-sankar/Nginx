@@ -13,8 +13,8 @@ build:
 deploy:
     context: sarath-sankar/DEV
     strategy: rolling
-    rolling_maxsurge: 0
-    rolling_maxunavailable: 2
+    maxSurge: 0
+    maxUnavailable: 1
     minReadySeconds: 15
     readinessProbe:
       httpGet:
