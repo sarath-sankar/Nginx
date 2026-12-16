@@ -15,7 +15,15 @@ deploy:
     strategy: rolling
     rolling_maxsurge: 0
     rolling_maxunavailable: 1
-    minReadySeconds: 30
+    minReadySeconds: 15
+    readinessProbe:
+      httpGet:
+        path: /
+        port: 80
+      initialDelaySeconds: 10
+      periodSeconds: 5
+    pdb:
+      minAvailable: 2
     replicas: 3
     port:
     - 8080
