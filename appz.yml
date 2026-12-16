@@ -13,6 +13,9 @@ build:
 deploy:
     context: sarath-sankar/DEV
     strategy: rolling
+    rolling_maxsurge: 0
+    rolling_maxunavailable: 1
+    minReadySeconds: 30
     replicas: 3
     port:
     - 8080
