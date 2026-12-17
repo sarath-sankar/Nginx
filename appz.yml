@@ -17,7 +17,7 @@ deploy:
     maxUnavailable: 1
     minReadySeconds: 15
     podAntiAffinity:
-      type: required                       # preferred | required (default: preferred)
+      type: preferred                       # preferred | required (default: preferred)
       topologyKey: kubernetes.io/hostname    # optional, default kubernetes.io/hostname
     readinessProbe:
       httpGet:
